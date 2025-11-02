@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ApexBook - Online Bookstore</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 class="logo">📚 ApexBook</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="favorites.html">Favorites</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="fade-in">
+      <!-- Hero Section -->
+      <section class="hero">
+        <h2>Welcome to ApexBook</h2>
+        <p>
+          Discover, explore, and save your favorite books from our online
+          collection.
+        </p>
+        <a href="books.html" class="btn">Explore Books</a>
+      </section>
+
+      <!-- Featured Books -->
+      <section class="featured">
+        <h2>📘 Featured Books</h2>
+        <div class="grid">
+          <div class="card">
+            <img
+              src="https://m.media-amazon.com/images/I/81iqZ2HHD-L.jpg"
+              alt="Harry Potter"
+            />
+            <h3>Harry Potter and the Sorcerer’s Stone</h3>
+            <p>J.K. Rowling</p>
+            <button
+              onclick="saveFavorite('Harry Potter and the Sorcerer’s Stone')"
+            >
+              ❤️ Save
+            </button>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://m.media-amazon.com/images/I/71aFt4+OTOL.jpg"
+              alt="The Alchemist"
+            />
+            <h3>The Alchemist</h3>
+            <p>Paulo Coelho</p>
+            <button onclick="saveFavorite('The Alchemist')">❤️ Save</button>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://m.media-amazon.com/images/I/81rH+LF2qIL.jpg"
+              alt="Atomic Habits"
+            />
+            <h3>Atomic Habits</h3>
+            <p>James Clear</p>
+            <button onclick="saveFavorite('Atomic Habits')">❤️ Save</button>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://m.media-amazon.com/images/I/81bsw6fnUiL.jpg"
+              alt="The 7 Habits"
+            />
+            <h3>The 7 Habits of Highly Effective People</h3>
+            <p>Stephen R. Covey</p>
+            <button
+              onclick="saveFavorite('The 7 Habits of Highly Effective People')"
+            >
+              ❤️ Save
+            </button>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://m.media-amazon.com/images/I/81A-mvlo+QL.jpg"
+              alt="To Kill a Mockingbird"
+            />
+            <h3>To Kill a Mockingbird</h3>
+            <p>Harper Lee</p>
+            <button onclick="saveFavorite('To Kill a Mockingbird')">
+              ❤️ Save
+            </button>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://m.media-amazon.com/images/I/71kxa1-0mfL.jpg"
+              alt="The Great Gatsby"
+            />
+            <h3>The Great Gatsby</h3>
+            <p>F. Scott Fitzgerald</p>
+            <button onclick="saveFavorite('The Great Gatsby')">❤️ Save</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>© 2025 ApexBook | Made with ❤️ by Harshith</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
